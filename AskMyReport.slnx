@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AskMyReport.Cli/AskMyReport.Cli.csproj" />
+    <Project Path="src/AskMyReport.Core/AskMyReport.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AskMyReport.Core.Tests/AskMyReport.Core.Tests.csproj" />
+  </Folder>
+</Solution>

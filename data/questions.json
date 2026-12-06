@@ -1,0 +1,82 @@
+[
+  {
+    "id": "q01",
+    "category": "fact-lookup",
+    "question": "What was the overall group revenue growth year-over-year in Q3, and how did the emerging markets division perform?",
+    "goldAnswer": "Overall group revenue grew 3.1% year-over-year, while the emerging markets division contracted by 1.5%.",
+    "evidenceContains": "3.1% year-over-year",
+    "expectedSection": "Section 3: Financial Analysis - Q3 Performance and Outlook"
+  },
+  {
+    "id": "q02",
+    "category": "fact-lookup",
+    "question": "What CPU clock speed, system memory, and typical power consumption benchmarks were confirmed for Model Zircon-5?",
+    "goldAnswer": "Confirmed specifications for Model Zircon-5 are a 3.8 GHz (Boost) CPU clock speed, 32GB LPDDR5X system memory, and power consumption of Idle 15W / Load 75W (Typical).",
+    "evidenceContains": "3.8 GHz (Boost)",
+    "expectedSection": "Section 6: Product Engineering - Finalizing Model Zircon-5 Specifications"
+  },
+  {
+    "id": "q03",
+    "category": "trap",
+    "question": "Which threat actor group and command-and-control IP address were associated with INC-2023-Q4-011?",
+    "goldAnswer": "INC-2023-Q4-011 was attributed to the ShadowNet Syndicate threat actor group and used command-and-control IP address 198.51.100.24.",
+    "evidenceContains": "198.51.100.24",
+    "expectedSection": "Section 10: Cybersecurity Analysis - Incident Response Report: INC-2023-Q4-011"
+  },
+  {
+    "id": "q04",
+    "category": "trap",
+    "question": "What diagnostic sensitivity and panel ID were reported for the XDR-471 syndrome biomarker work?",
+    "goldAnswer": "The novel diagnostic biomarker panel (Panel ID: XDR-BioMk-v2) achieved greater than 85% sensitivity in early validation sets.",
+    "evidenceContains": "XDR-BioMk-v2",
+    "expectedSection": "Section 1: Medical Research - Understanding XDR-471 Syndrome"
+  },
+  {
+    "id": "q05",
+    "category": "paraphrase",
+    "question": "For roughly how long did the 1921 trade agreement's Annex B provisions disadvantage smaller market participants?",
+    "goldAnswer": "Annex B created unintended barriers favoring established incumbents and hindered smaller players for nearly a decade.",
+    "evidenceContains": "nearly a decade",
+    "expectedSection": "Section 7: Historical Research - Re-evaluating the Galveston Accords (1921)"
+  },
+  {
+    "id": "q06",
+    "category": "exact-identifier",
+    "question": "What docket number was cited in Synergy Dynamics v. Apex Solutions, and what internal policy reference was implemented for data privacy compliance?",
+    "goldAnswer": "The docket number was CV-23-1101, and the internal data privacy compliance framework policy reference is LEG-DP-FRMK-v3.",
+    "evidenceContains": "LEG-DP-FRMK-v3",
+    "expectedSection": "Section 5: Legal Developments - Navigating IP Precedents and Regulatory Shifts"
+  },
+  {
+    "id": "q07",
+    "category": "multi-chunk",
+    "question": "In Project Cerberus Phase 2B, what percentage of interface specifications were met, and how long did Risk-CB-018 delay the delivery schedule?",
+    "goldAnswer": "Module integration met 90% of the defined interface specifications (CERB-INT-SPEC-v2.1), and Risk-CB-018 (External Dependency Delay) delayed the schedule by approximately three weeks.",
+    "evidenceContains": "approximately three weeks",
+    "expectedSection": "Section 8: Project Management - Progress on Project Cerberus Phase 2B"
+  },
+  {
+    "id": "q08",
+    "category": "numeric-detail",
+    "question": "What tensile strength, thermal conductivity, and fatigue test parameters were measured for Material Composite XT-5?",
+    "goldAnswer": "Material Composite XT-5 averaged 450 ± 15 MPa tensile strength (18% above benchmark), 0.8 ± 0.05 W/(m·K) thermal conductivity, and showed micro-fracturing during fatigue testing at 10^5 cycles and 200 MPa stress.",
+    "evidenceContains": "450 ± 15 MPa",
+    "expectedSection": "Section 4: Scientific Experimentation - Characterization of Material Composite XT-5"
+  },
+  {
+    "id": "q09",
+    "category": "unanswerable",
+    "question": "What was the total dollar budget allocated to Project Hercules for operational expenditure optimization?",
+    "goldAnswer": "Not found in the document.",
+    "evidenceContains": "",
+    "expectedSection": ""
+  },
+  {
+    "id": "q10",
+    "category": "section-scoped",
+    "question": "What four cross-functional task forces are proposed in Future Directions?",
+    "goldAnswer": "The four proposed cross-functional task forces are: 1. Data Integration & Security, 2. Materials & Product Innovation, 3. Resource Optimization & Risk Management, and 4. Historical Context & Strategic Foresight.",
+    "evidenceContains": "Materials & Product Innovation",
+    "expectedSection": "Future Directions"
+  }
+]
